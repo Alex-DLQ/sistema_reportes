@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f3efe6;
+  color: #1c2b24;
+}
+
+.leaflet-container {
+  position: relative;
+  z-index: 0;
+  height: 100%;
+  width: 100%;
+  border-radius: 1rem;
+  font-family: inherit;
+  background: #e7e1d6;
+}
+
+.leaflet-container img,
+.leaflet-container .leaflet-tile {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.pin-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+input,
+textarea,
+button,
+select {
+  font: inherit;
+}
